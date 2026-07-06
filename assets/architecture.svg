@@ -1,0 +1,46 @@
+<svg width="920" height="640" viewBox="0 0 920 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Full-stack cloud architecture</title>
+  <desc id="desc">Illustration of a full-stack Java application with frontend, APIs, Kafka, databases, and AWS deployment.</desc>
+  <rect width="920" height="640" rx="28" fill="#F7FAFB"/>
+  <rect x="46" y="46" width="828" height="548" rx="24" fill="white" stroke="#DCE7ED" stroke-width="2"/>
+  <rect x="86" y="86" width="748" height="88" rx="14" fill="#15324A"/>
+  <circle cx="122" cy="130" r="10" fill="#E9685A"/>
+  <circle cx="154" cy="130" r="10" fill="#F2B84B"/>
+  <circle cx="186" cy="130" r="10" fill="#6EA65A"/>
+  <rect x="240" y="112" width="320" height="16" rx="8" fill="#D8EAF1"/>
+  <rect x="240" y="140" width="220" height="10" rx="5" fill="#7AB7C4"/>
+  <rect x="86" y="214" width="210" height="132" rx="18" fill="#E9F6F4" stroke="#B9DDD8" stroke-width="2"/>
+  <text x="118" y="254" fill="#0D6F70" font-family="Inter, Arial" font-size="20" font-weight="700">React / Angular</text>
+  <text x="118" y="286" fill="#476173" font-family="Inter, Arial" font-size="15">Business screens</text>
+  <text x="118" y="312" fill="#476173" font-family="Inter, Arial" font-size="15">Search · Status · Retry</text>
+  <rect x="354" y="214" width="212" height="132" rx="18" fill="#EEF5FB" stroke="#BFD5E6" stroke-width="2"/>
+  <text x="386" y="254" fill="#0F5B8F" font-family="Inter, Arial" font-size="20" font-weight="700">Spring Boot APIs</text>
+  <text x="386" y="286" fill="#476173" font-family="Inter, Arial" font-size="15">Java 17 services</text>
+  <text x="386" y="312" fill="#476173" font-family="Inter, Arial" font-size="15">Security · REST · JPA</text>
+  <rect x="624" y="214" width="210" height="132" rx="18" fill="#FFF7E9" stroke="#EACD91" stroke-width="2"/>
+  <text x="656" y="254" fill="#A46E14" font-family="Inter, Arial" font-size="20" font-weight="700">Kafka Events</text>
+  <text x="656" y="286" fill="#5E6470" font-family="Inter, Arial" font-size="15">Async workflows</text>
+  <text x="656" y="312" fill="#5E6470" font-family="Inter, Arial" font-size="15">Retries · DLQ · Audit</text>
+  <path d="M296 280H354" stroke="#7D95A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M566 280H624" stroke="#7D95A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M318 280L336 268V292L318 280Z" fill="#7D95A6"/>
+  <path d="M588 280L606 268V292L588 280Z" fill="#7D95A6"/>
+  <rect x="126" y="404" width="176" height="110" rx="16" fill="#F8FBFD" stroke="#DCE7ED" stroke-width="2"/>
+  <text x="158" y="444" fill="#15324A" font-family="Inter, Arial" font-size="19" font-weight="700">Oracle SQL</text>
+  <text x="158" y="474" fill="#657386" font-family="Inter, Arial" font-size="14">Reports</text>
+  <text x="158" y="498" fill="#657386" font-family="Inter, Arial" font-size="14">Optimization</text>
+  <rect x="372" y="404" width="176" height="110" rx="16" fill="#F8FBFD" stroke="#DCE7ED" stroke-width="2"/>
+  <text x="404" y="444" fill="#15324A" font-family="Inter, Arial" font-size="19" font-weight="700">MongoDB</text>
+  <text x="404" y="474" fill="#657386" font-family="Inter, Arial" font-size="14">Metadata</text>
+  <text x="404" y="498" fill="#657386" font-family="Inter, Arial" font-size="14">Flexible search</text>
+  <rect x="618" y="404" width="176" height="110" rx="16" fill="#F8FBFD" stroke="#DCE7ED" stroke-width="2"/>
+  <text x="650" y="444" fill="#15324A" font-family="Inter, Arial" font-size="19" font-weight="700">AWS ECS</text>
+  <text x="650" y="474" fill="#657386" font-family="Inter, Arial" font-size="14">Fargate</text>
+  <text x="650" y="498" fill="#657386" font-family="Inter, Arial" font-size="14">CloudWatch</text>
+  <path d="M460 346V404" stroke="#7D95A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M460 380L448 362H472L460 380Z" fill="#7D95A6"/>
+  <path d="M460 346C460 372 214 372 214 404" stroke="#7D95A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M460 346C460 372 706 372 706 404" stroke="#7D95A6" stroke-width="4" stroke-linecap="round"/>
+  <rect x="86" y="548" width="748" height="1" fill="#DCE7ED"/>
+  <text x="86" y="570" fill="#657386" font-family="Inter, Arial" font-size="14">CI/CD · JUnit · Mockito · Spring Security · JWT · CloudWatch · Root-cause analysis</text>
+</svg>
